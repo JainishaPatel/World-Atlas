@@ -1,0 +1,30 @@
+[
+    {
+        "icon": "MdPlace",
+        "title": "Find us",
+        "details": "Mumbai, Maharashtra",
+        "link": "https://www.google.com/maps/search/?api=1&query=Mumbai+Maharashtra",
+        "target": "_blank"
+    },
+    {
+        "icon": "IoCallSharp",
+        "title": "Call us",
+        "details": "9998887776",
+        "link": "tel:+919998887776",
+        "target": "_self"
+    },
+    {
+        "icon": "TbMailPlus",
+        "title": "Mail us",
+        "details": "worldAtlas12@mail.com",
+        "link": "mailto:worldAtlas12@mail.com",
+        "target": "_self"
+    },
+    {
+        "icon": "FaInstagram",
+        "title": "Follow us",
+        "details": "@worldAtlas12",
+        "link": "https://www.instagram.com/worldAtlas12/",
+        "target": "_blank"
+    }
+]

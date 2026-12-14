@@ -1,0 +1,1057 @@
+/* =========================
+   1. GLOBAL STYLES
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --bg-primary: #000;
+    --bg-secondary: #121212;
+    --bg-card: #1a171c;
+    --bg-hover: #292929;
+    --text-primary: #fff;
+    --text-secondary: #999;
+    --accent: #19c2bc;
+    --border: #333;
+    --transition: 0.3s ease;
+    --navbar-height: 7rem;
+}
+
+body {
+    min-height: 100vh;
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+    padding-top: var(--navbar-height);
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+input,
+textarea,
+select {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+.container,
+.home-container,
+.about-container,
+.contact-container,
+.country-section ul,
+.country-details-container,
+.search-filter-container {
+    width: 100%;
+    max-width: 130rem;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 3rem;
+    padding-right: 3rem;
+}
+
+/* =========================
+   2. HEADER & NAVBAR
+========================= */
+
+.header-container {
+    width: 100%;
+    background-color: #171717;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    border-bottom: 1px solid #ffffff10;
+}
+
+.container {
+    min-height: var(--navbar-height);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navbar-flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 2rem;
+    letter-spacing: 0.2rem;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.logo span {
+    color: var(--accent);
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    list-style: none;
+    font-size: 1.5rem;
+}
+
+nav ul a {
+    transition: color var(--transition);
+}
+
+nav ul a:hover {
+    color: var(--accent);
+}
+
+.ham-menu {
+    display: none;
+    font-size: 2.5rem;
+    cursor: pointer;
+}
+
+.ham-menu-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 0.8rem 1.2rem;
+    border-radius: 0.8rem;
+
+    background-color: #232323;
+    color: #fff;
+    border: 1px solid #333;
+
+    font-size: 2rem;
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+.ham-menu-btn:hover {
+    background-color: #19c2bc;
+    color: #000;
+}
+
+.ham-menu-btn:focus-visible {
+    outline: 2px solid #19c2bc;
+    outline-offset: 3px;
+}
+
+/* =========================
+   3. HERO SECTION
+========================= */
+
+.hero-section {
+    width: 100%;
+    padding: 5rem 0;
+}
+
+.home-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5rem;
+}
+
+.hero-content {
+    flex: 1;
+    max-width: 55rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+}
+
+.hero-heading {
+    font-size: clamp(3rem, 4vw, 5rem);
+    line-height: 1.2;
+}
+
+.hero-heading span {
+    color: var(--accent);
+}
+
+.hero-para {
+    font-size: 1.6rem;
+    line-height: 1.8;
+    color: var(--text-secondary);
+}
+
+.hero-btn {
+    width: fit-content;
+    min-width: 15rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+
+    background-color: var(--bg-secondary);
+    color: var(--text-primary);
+    border: 1px solid var(--accent);
+    border-radius: 3rem;
+    padding: 1.2rem 2.5rem;
+    font-size: 1.5rem;
+
+    transition: all var(--transition);
+}
+
+.hero-btn:hover {
+    background-color: var(--accent);
+    color: #000;
+    transform: translateY(-3px);
+}
+
+.hero-image {
+    flex: 1;
+    max-width: 60rem;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 35rem;
+    object-fit: cover;
+    border-radius: 43% 57% 36% 64% / 100% 0% 100% 0%;
+}
+
+/* =========================
+   4. ABOUT SECTION
+========================= */
+
+.about-container {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+}
+
+.about-heading {
+    text-align: center;
+    margin: 3rem 0 5rem;
+    font-size: 3rem;
+}
+
+.about-heading span {
+    color: var(--accent);
+}
+
+.country-container {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 2.5rem;
+}
+
+.country-container li {
+    min-height: 20rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1rem;
+
+    list-style: none;
+    background: linear-gradient(135deg, #080509, #1a171c, #080509);
+
+    border: 1px solid var(--border);
+    border-radius: 1.5rem;
+    padding: 2.5rem;
+
+    transition:
+        transform var(--transition),
+        border-color var(--transition);
+}
+
+.country-container li:hover {
+    transform: translateY(-5px);
+    border-color: var(--accent);
+}
+
+.country-container h2 {
+    font-size: 2rem;
+    color: var(--accent);
+}
+
+.country-container h3 {
+    font-size: 1.6rem;
+    color: #ffffff99;
+}
+
+.country-container p {
+    font-size: 1.5rem;
+}
+
+.country-container p span {
+    color: var(--text-secondary);
+}
+
+/* =========================
+   5. CONTACT SECTION
+========================= */
+
+.contact-container {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+}
+
+.contact-container h1 {
+    margin: 2rem 0 4rem;
+    text-align: center;
+    font-size: 3rem;
+}
+
+.contact-container form {
+    width: 100%;
+    max-width: 60rem;
+    margin: 0 auto;
+
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.contact-container form input,
+.contact-container form textarea {
+    width: 100%;
+    padding: 1.5rem;
+    border: 1px solid var(--border);
+    border-radius: 0.8rem;
+
+    color: var(--text-primary);
+    background-color: var(--bg-secondary);
+
+    font-size: 1.5rem;
+    outline: none;
+    transition: border-color var(--transition);
+}
+
+.contact-container form input:focus,
+.contact-container form textarea:focus {
+    border-color: var(--accent);
+}
+
+.contact-container textarea {
+    min-height: 15rem;
+    resize: vertical;
+}
+
+.contact-btn {
+    background-color: var(--bg-secondary);
+    color: var(--text-primary);
+    border: 1px solid var(--accent);
+    border-radius: 0.8rem;
+    padding: 1.3rem;
+    font-size: 1.6rem;
+    transition: all var(--transition);
+}
+
+.contact-btn:hover {
+    background-color: var(--accent);
+    color: #000;
+}
+
+/* =========================
+   6. FOOTER
+========================= */
+
+.footer-container {
+    width: 100%;
+    margin-top: 5rem;
+    background-color: #111;
+    border-top: 1px solid #ffffff10;
+}
+
+.footer-container ul {
+    max-width: 130rem;
+    margin: 0 auto;
+    padding: 3rem;
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 2rem;
+}
+
+.footer-container ul li {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 1rem;
+}
+
+.footer-icon {
+    font-size: 2.5rem;
+    display: flex;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.footer-icon a {
+    color: var(--accent);
+    transition: transform var(--transition);
+}
+
+.footer-icon a:hover {
+    transform: scale(1.2);
+}
+
+.footer-info h2 {
+    font-size: 1.7rem;
+}
+
+.footer-info p {
+    font-size: 1.3rem;
+    color: var(--text-secondary);
+}
+
+.copyright {
+    text-align: center;
+    font-size: 1.4rem;
+    padding: 2rem 1rem;
+    color: #777;
+    border-top: 1px solid #ffffff10;
+}
+
+/* =========================
+   7. LOADER
+========================= */
+
+.loader-container {
+    min-height: 20rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.loader {
+    width: 5rem;
+    padding: 0.8rem;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: var(--accent);
+
+    --_m:
+        conic-gradient(#0000 10%, #000), linear-gradient(#000 0 0) content-box;
+
+    -webkit-mask: var(--_m);
+    mask: var(--_m);
+    -webkit-mask-composite: source-out;
+    mask-composite: subtract;
+
+    animation: l3 1s infinite linear;
+}
+
+@keyframes l3 {
+    to {
+        transform: rotate(1turn);
+    }
+}
+
+/* =========================
+   8. COUNTRY LIST SECTION
+========================= */
+
+.country-section {
+    width: 100%;
+}
+
+.country-section ul {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 2.5rem;
+}
+
+.country-section ul li {
+    min-width: 0;
+    min-height: 28rem;
+
+    padding: 1.5rem;
+    list-style: none;
+
+    background: linear-gradient(135deg, #080509, #1a171c, #080509);
+
+    border: 1px solid var(--border);
+    border-radius: 1rem;
+
+    display: flex;
+    flex-direction: column;
+
+    transition:
+        transform var(--transition),
+        border-color var(--transition);
+}
+
+.country-section ul li:hover {
+    transform: translateY(-5px);
+    border-color: var(--accent);
+}
+
+.country-flag {
+    width: 100%;
+    height: 13rem;
+    overflow: hidden;
+    border-radius: 0.7rem;
+}
+
+.country-flag img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 0.7rem;
+}
+
+.country-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 0.8rem;
+    padding-top: 1rem;
+}
+
+.country-info .country-name {
+    font-size: 1.8rem;
+    text-align: center;
+    font-family: Georgia, "Times New Roman", Times, serif;
+    margin-bottom: 0.5rem;
+}
+
+.country-info p {
+    font-size: 1.3rem;
+}
+
+.country-info p span {
+    color: var(--text-secondary);
+}
+
+.country-info button {
+    width: 100%;
+    padding: 0.8rem 1rem;
+    font-size: 1.3rem;
+
+    background-color: #000;
+    color: var(--text-primary);
+
+    border: 1px solid var(--border);
+    border-radius: 0.5rem;
+
+    transition: all var(--transition);
+}
+
+.country-info button:hover {
+    background-color: var(--accent);
+    color: #000;
+}
+
+/* =========================
+   9. COUNTRY DETAILS PAGE
+========================= */
+
+.country-details-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6rem;
+
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+}
+
+.country-flag-icon {
+    width: 50%;
+    max-width: 55rem;
+    aspect-ratio: 5 / 4;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.country-details {
+    flex: 1;
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.country-details h2 {
+    font-size: 3rem;
+    color: var(--accent);
+}
+
+.country-details p {
+    font-size: 1.5rem;
+    line-height: 1.7;
+}
+
+.country-details p span {
+    color: var(--text-secondary);
+}
+
+.country-details ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    font-size: 1.5rem;
+}
+
+.country-details ul li {
+    color: var(--text-secondary);
+    margin-left: 0;
+}
+
+li {
+    list-style: none;
+}
+
+.go-back-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+
+    width: fit-content;
+    padding: 1rem 2rem;
+
+    background-color: #232323;
+    color: #fff;
+
+    border: 1px solid #ffffff30;
+    border-radius: 0.8rem;
+
+    font-size: 1.5rem;
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+.go-back-btn:hover {
+    background-color: #19c2bc;
+    color: #000;
+    border-color: #19c2bc;
+    transform: translateX(-3px);
+}
+
+.go-back-btn:focus-visible {
+    outline: 2px solid #19c2bc;
+    outline-offset: 3px;
+}
+
+/* =========================
+   10. SEARCH & FILTER
+========================= */
+
+.search-filter-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+}
+
+.search-input,
+.select-section {
+    min-width: 0;
+    padding: 1.2rem 1.5rem;
+    font-size: 1.5rem;
+
+    color: var(--text-primary);
+    background-color: var(--bg-secondary);
+
+    border: 1px solid var(--border);
+    border-radius: 0.5rem;
+    outline: none;
+}
+
+.search-input {
+    flex: 1;
+    max-width: 40rem;
+}
+
+.search-input:focus,
+.select-section:focus {
+    border-color: var(--accent);
+}
+
+.select-section option {
+    background-color: var(--bg-secondary);
+    color: var(--text-primary);
+}
+
+.asc-dec-btn-container {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.asc-dec-btn-container button {
+    padding: 1.2rem 1.5rem;
+    background-color: var(--bg-secondary);
+    color: var(--text-primary);
+    border: 1px solid var(--border);
+    border-radius: 0.5rem;
+    transition: all var(--transition);
+    font-size: 1.3rem;
+}
+
+.asc-dec-btn-container button:hover {
+    background-color: var(--accent);
+    color: #000;
+}
+
+/* =========================
+   11. ERROR PAGE
+========================= */
+
+.error-page {
+    min-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    padding: 2rem;
+    text-align: center;
+    background-color: #0b0b0b;
+    color: #fff;
+}
+
+.error-page h1 {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    color: #19c2bc;
+}
+
+.error-page h2 {
+    font-size: 1.2rem;
+    font-weight: 400;
+    color: #bdbdbd;
+}
+
+.error-page button {
+    margin-top: 1rem;
+    padding: 0;
+    border: none;
+    border-radius: 0.5rem;
+    background-color: #19c2bc;
+    transition:
+        background-color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.error-page button:hover {
+    background-color: #13a39e;
+    transform: translateY(-3px);
+}
+
+.error-page button a {
+    display: block;
+    padding: 0.8rem 1.8rem;
+    color: #000;
+    font-size: 1.3rem;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.error-page button:focus-visible {
+    outline: 2px solid #19c2bc;
+    outline-offset: 4px;
+}
+
+/* =========================
+   12. RESPONSIVE DESIGN
+========================= */
+
+/* Large tablets and small laptops */
+
+@media screen and (max-width: 1100px) {
+    .country-container {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .country-section ul {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .country-details-container {
+        gap: 3rem;
+    }
+}
+
+/* Tablets */
+
+@media screen and (max-width: 900px) {
+    html {
+        font-size: 60%;
+    }
+
+    .hero-section {
+        padding: 3rem 0;
+    }
+
+    .home-container {
+        gap: 3rem;
+    }
+
+    .hero-image img {
+        height: 28rem;
+    }
+
+    .country-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .country-section ul {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .country-details-container {
+        gap: 3rem;
+    }
+
+    .country-flag-icon {
+        width: 45%;
+    }
+
+    .menu-web {
+        display: none;
+    }
+
+    .ham-menu {
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+    }
+
+    .menu-mobile {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+
+        padding: 2rem;
+        background-color: #171717;
+
+        border-top: 1px solid var(--border);
+        box-shadow: 0 1.4rem 2.8rem #0008;
+    }
+
+    .menu-mobile ul {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 2rem;
+    }
+}
+
+/* Mobile devices */
+
+@media screen and (max-width: 600px) {
+    html {
+        font-size: 56.25%;
+    }
+
+    .container,
+    .home-container,
+    .about-container,
+    .contact-container,
+    .country-section ul,
+    .country-details-container,
+    .search-filter-container {
+        padding-left: 2rem;
+        padding-right: 2rem;
+    }
+
+    /* Hero */
+
+    .hero-section {
+        padding: 2rem 0;
+    }
+
+    .home-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 3rem;
+    }
+
+    .hero-content {
+        max-width: 100%;
+        align-items: center;
+    }
+
+    .hero-heading {
+        font-size: 3.5rem;
+    }
+
+    .hero-para {
+        font-size: 1.5rem;
+    }
+
+    .hero-image {
+        width: 100%;
+        max-width: 45rem;
+    }
+
+    .hero-image img {
+        height: 25rem;
+    }
+
+    /* About */
+
+    .about-heading {
+        font-size: 2.7rem;
+        margin: 2rem 0 3rem;
+    }
+
+    .country-container {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .country-container li {
+        min-height: 17rem;
+    }
+
+    /* Contact */
+
+    .contact-container h1 {
+        font-size: 2.7rem;
+    }
+
+    .contact-container form {
+        max-width: 100%;
+    }
+
+    /* Footer */
+
+    .footer-container ul {
+        padding: 2rem;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    /* Country cards */
+
+    .country-section ul {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1.5rem;
+        padding-top: 3rem;
+        padding-bottom: 3rem;
+    }
+
+    .country-section ul li {
+        min-height: 26rem;
+        padding: 1rem;
+    }
+
+    .country-flag {
+        height: 11rem;
+    }
+
+    .country-info .country-name {
+        font-size: 1.6rem;
+    }
+
+    /* Country details */
+
+    .country-details-container {
+        flex-direction: column;
+        gap: 3rem;
+        padding-top: 3rem;
+    }
+
+    .country-flag-icon {
+        width: 100%;
+        max-width: 40rem;
+        aspect-ratio: 5 / 4;
+    }
+
+    .country-details {
+        width: 100%;
+    }
+
+    .country-details h2 {
+        font-size: 2.7rem;
+    }
+
+    /* Search and filters */
+
+    .search-filter-container {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 1.5rem;
+    }
+
+    .search-input,
+    .select-section {
+        width: 100%;
+        max-width: none;
+    }
+
+    .asc-dec-btn-container {
+        width: 100%;
+    }
+
+    .asc-dec-btn-container button {
+        flex: 1;
+    }
+
+    /* Error Page */
+
+    .error-page {
+        padding: 1.5rem;
+    }
+
+    .error-page h1 {
+        font-size: 2rem;
+    }
+
+    .error-page h2 {
+        font-size: 1rem;
+    }
+}
+
+/* Small mobile devices */
+
+@media screen and (max-width: 380px) {
+    .logo {
+        font-size: 1.7rem;
+    }
+
+    .country-section ul {
+        grid-template-columns: 1fr;
+    }
+
+    .country-section ul li {
+        min-height: 30rem;
+    }
+
+    .country-flag {
+        height: 16rem;
+    }
+
+    .hero-heading {
+        font-size: 3rem;
+    }
+}

@@ -1,0 +1,1367 @@
+[
+    {
+        "id": 1,
+        "countryName": "Afghanistan",
+        "capital": "Kabul",
+        "population": 42239854,
+        "interestingFact": "Afghanistan is the world's largest producer of saffron and has been a crossroads of ancient trade routes for millennia."
+    },
+    {
+        "id": 2,
+        "countryName": "Albania",
+        "capital": "Tirana",
+        "population": 2775634,
+        "interestingFact": "Albania has more than 173,000 concrete bunkers built across the country during the Cold War."
+    },
+    {
+        "id": 3,
+        "countryName": "Algeria",
+        "capital": "Algiers",
+        "population": 45606480,
+        "interestingFact": "Algeria is the largest country in Africa by land area, with over 80% of its territory covered by the Sahara Desert."
+    },
+    {
+        "id": 4,
+        "countryName": "Andorra",
+        "capital": "Andorra la Vella",
+        "population": 80088,
+        "interestingFact": "Andorra is the only country in the world where Catalan is the sole official language."
+    },
+    {
+        "id": 5,
+        "countryName": "Angola",
+        "capital": "Luanda",
+        "population": 36684202,
+        "interestingFact": "Angola is home to the giant sable antelope, a rare species found nowhere else on Earth."
+    },
+    {
+        "id": 6,
+        "countryName": "Antigua and Barbuda",
+        "capital": "St. John's",
+        "population": 94298,
+        "interestingFact": "Antigua boasts 365 beaches—one for every day of the year."
+    },
+    {
+        "id": 7,
+        "countryName": "Argentina",
+        "capital": "Buenos Aires",
+        "population": 46621847,
+        "interestingFact": "Argentina is the birthplace of the tango and has both the highest and lowest points in the Southern Hemisphere."
+    },
+    {
+        "id": 8,
+        "countryName": "Armenia",
+        "capital": "Yerevan",
+        "population": 2777970,
+        "interestingFact": "Armenia was the first nation to adopt Christianity as its state religion in 301 AD."
+    },
+    {
+        "id": 9,
+        "countryName": "Australia",
+        "capital": "Canberra",
+        "population": 26638544,
+        "interestingFact": "Australia is home to the Great Barrier Reef, the largest living structure on Earth visible from space."
+    },
+    {
+        "id": 10,
+        "countryName": "Austria",
+        "capital": "Vienna",
+        "population": 9104772,
+        "interestingFact": "Vienna's Tiergarten Schönbrunn, founded in 1752, is the oldest continuously operating zoo in the world."
+    },
+    {
+        "id": 11,
+        "countryName": "Azerbaijan",
+        "capital": "Baku",
+        "population": 10151517,
+        "interestingFact": "Azerbaijan is known as the 'Land of Fire' due to natural gas vents that burn continuously on hillsides."
+    },
+    {
+        "id": 12,
+        "countryName": "Bahamas",
+        "capital": "Nassau",
+        "population": 412623,
+        "interestingFact": "The Bahamas has the world's third-largest barrier reef and the clearest ocean water on the planet."
+    },
+    {
+        "id": 13,
+        "countryName": "Bahrain",
+        "capital": "Manama",
+        "population": 1485509,
+        "interestingFact": "Bahrain is an archipelago of more than 30 islands and was the center of the ancient Dilmun civilization."
+    },
+    {
+        "id": 14,
+        "countryName": "Bangladesh",
+        "capital": "Dhaka",
+        "population": 172954319,
+        "interestingFact": "Bangladesh is home to the Sundarbans, the largest mangrove forest in the world and habitat of the Royal Bengal tiger."
+    },
+    {
+        "id": 15,
+        "countryName": "Barbados",
+        "capital": "Bridgetown",
+        "population": 281995,
+        "interestingFact": "Barbados is widely recognized as the birthplace of rum, with distillation dating back to the 17th century."
+    },
+    {
+        "id": 16,
+        "countryName": "Belarus",
+        "capital": "Minsk",
+        "population": 9178298,
+        "interestingFact": "Over 40% of Belarus is covered by dense forests, including parts of the ancient Białowieża Forest."
+    },
+    {
+        "id": 17,
+        "countryName": "Belgium",
+        "capital": "Brussels",
+        "population": 11822592,
+        "interestingFact": "Belgium produces over 220,000 tons of chocolate annually and has more castles per square kilometer than any other country."
+    },
+    {
+        "id": 18,
+        "countryName": "Belize",
+        "capital": "Belmopan",
+        "population": 410825,
+        "interestingFact": "Belize is the only Central American country where English is the official language."
+    },
+    {
+        "id": 19,
+        "countryName": "Benin",
+        "capital": "Porto-Novo",
+        "population": 13712828,
+        "interestingFact": "Benin is considered the birthplace of the Vodun (Voodoo) religion, which is officially recognized there."
+    },
+    {
+        "id": 20,
+        "countryName": "Bhutan",
+        "capital": "Thimphu",
+        "population": 787424,
+        "interestingFact": "Bhutan measures prosperity using Gross National Happiness instead of GDP and is the world's only carbon-negative country."
+    },
+    {
+        "id": 21,
+        "countryName": "Bolivia",
+        "capital": "Sucre",
+        "population": 12388571,
+        "interestingFact": "Bolivia contains Salar de Uyuni, the world's largest salt flat, which turns into a giant mirror during the rainy season."
+    },
+    {
+        "id": 22,
+        "countryName": "Bosnia and Herzegovina",
+        "capital": "Sarajevo",
+        "population": 3210847,
+        "interestingFact": "Sarajevo hosted the 1984 Winter Olympics and is home to Perućica, one of Europe's last remaining primeval forests."
+    },
+    {
+        "id": 23,
+        "countryName": "Botswana",
+        "capital": "Gaborone",
+        "population": 2675352,
+        "interestingFact": "Botswana has the largest elephant population in Africa, with over 130,000 elephants."
+    },
+    {
+        "id": 24,
+        "countryName": "Brazil",
+        "capital": "Brasília",
+        "population": 216422446,
+        "interestingFact": "Brazil holds around 60% of the Amazon Rainforest, the largest tropical rainforest in the world."
+    },
+    {
+        "id": 25,
+        "countryName": "Brunei",
+        "capital": "Bandar Seri Begawan",
+        "population": 452524,
+        "interestingFact": "Brunei is home to Kampong Ayer, the world's largest water village built entirely on stilts."
+    },
+    {
+        "id": 26,
+        "countryName": "Bulgaria",
+        "capital": "Sofia",
+        "population": 6430370,
+        "interestingFact": "Bulgaria is the oldest country in Europe that has not changed its name since it was first established in 681 AD."
+    },
+    {
+        "id": 27,
+        "countryName": "Burkina Faso",
+        "capital": "Ouagadougou",
+        "population": 23251485,
+        "interestingFact": "The name 'Burkina Faso' translates to 'Land of Honest People' in the local Mooré and Dioula languages."
+    },
+    {
+        "id": 28,
+        "countryName": "Burundi",
+        "capital": "Gitega",
+        "population": 13238559,
+        "interestingFact": "Burundi is famous for its Royal Drummers of Gitega, whose traditional percussion is recognized by UNESCO."
+    },
+    {
+        "id": 29,
+        "countryName": "Cabo Verde",
+        "capital": "Praia",
+        "population": 598682,
+        "interestingFact": "Cabo Verde is a volcanic archipelago of 10 islands located off the northwest coast of Africa."
+    },
+    {
+        "id": 30,
+        "countryName": "Cambodia",
+        "capital": "Phnom Penh",
+        "population": 16944826,
+        "interestingFact": "Cambodia's Angkor Wat is the largest religious monument in the world and appears on the nation's flag."
+    },
+    {
+        "id": 31,
+        "countryName": "Cameroon",
+        "capital": "Yaoundé",
+        "population": 28647293,
+        "interestingFact": "Cameroon is often called 'Africa in miniature' because it features all the major climates and vegetation of the continent."
+    },
+    {
+        "id": 32,
+        "countryName": "Canada",
+        "capital": "Ottawa",
+        "population": 40097761,
+        "interestingFact": "Canada has more lakes than the rest of the world's lakes combined and the longest coastline of any country."
+    },
+    {
+        "id": 33,
+        "countryName": "Central African Republic",
+        "capital": "Bangui",
+        "population": 5742315,
+        "interestingFact": "The Central African Republic is one of the best places in the world to observe western lowland gorillas in the wild."
+    },
+    {
+        "id": 34,
+        "countryName": "Chad",
+        "capital": "N'Djamena",
+        "population": 18278568,
+        "interestingFact": "Chad is named after Lake Chad, which was once one of the largest lakes in the world."
+    },
+    {
+        "id": 35,
+        "countryName": "Chile",
+        "capital": "Santiago",
+        "population": 19629590,
+        "interestingFact": "Chile is home to the Atacama Desert, the driest non-polar desert on Earth."
+    },
+    {
+        "id": 36,
+        "countryName": "China",
+        "capital": "Beijing",
+        "population": 1411750000,
+        "interestingFact": "China is home to the Great Wall, the longest man-made structure ever built, stretching over 21,000 kilometers."
+    },
+    {
+        "id": 37,
+        "countryName": "Colombia",
+        "capital": "Bogotá",
+        "population": 52085168,
+        "interestingFact": "Colombia is the only South American country with coastlines on both the Pacific Ocean and the Caribbean Sea."
+    },
+    {
+        "id": 38,
+        "countryName": "Comoros",
+        "capital": "Moroni",
+        "population": 852075,
+        "interestingFact": "Comoros is the world's largest producer of ylang-ylang essence, a key ingredient in luxury perfumes."
+    },
+    {
+        "id": 39,
+        "countryName": "Congo (Congo-Brazzaville)",
+        "capital": "Brazzaville",
+        "population": 6106869,
+        "interestingFact": "Brazzaville and Kinshasa (capital of the DRC) are the two closest capital cities in the world, separated only by the Congo River."
+    },
+    {
+        "id": 40,
+        "countryName": "Costa Rica",
+        "capital": "San José",
+        "population": 5212173,
+        "interestingFact": "Costa Rica abolished its military in 1948 and generates nearly 99% of its electricity from renewable sources."
+    },
+    {
+        "id": 41,
+        "countryName": "Croatia",
+        "capital": "Zagreb",
+        "population": 3853200,
+        "interestingFact": "Croatia is the birthplace of the necktie (cravat) and has over 1,200 islands along its Adriatic coast."
+    },
+    {
+        "id": 42,
+        "countryName": "Cuba",
+        "capital": "Havana",
+        "population": 11194449,
+        "interestingFact": "Cuba is home to the bee hummingbird, the smallest bird in the world, measuring just 5 centimeters long."
+    },
+    {
+        "id": 43,
+        "countryName": "Cyprus",
+        "capital": "Nicosia",
+        "population": 1260138,
+        "interestingFact": "Nicosia is the last divided capital city in the world, split between the Republic of Cyprus and Northern Cyprus."
+    },
+    {
+        "id": 44,
+        "countryName": "Czechia (Czech Republic)",
+        "capital": "Prague",
+        "population": 10827529,
+        "interestingFact": "The Czech Republic has the highest beer consumption per capita in the world."
+    },
+    {
+        "id": 45,
+        "countryName": "Democratic Republic of the Congo",
+        "capital": "Kinshasa",
+        "population": 102262808,
+        "interestingFact": "The Congo River is the deepest river in the world, reaching depths of over 220 meters."
+    },
+    {
+        "id": 46,
+        "countryName": "Denmark",
+        "capital": "Copenhagen",
+        "population": 5946952,
+        "interestingFact": "Denmark is the birthplace of LEGO and features the oldest continuously used national flag in the world, the Dannebrog."
+    },
+    {
+        "id": 47,
+        "countryName": "Djibouti",
+        "capital": "Djibouti",
+        "population": 1136455,
+        "interestingFact": "Djibouti is home to Lake Assal, the lowest point in Africa and one of the saltiest bodies of water on Earth."
+    },
+    {
+        "id": 48,
+        "countryName": "Dominica",
+        "capital": "Roseau",
+        "population": 73040,
+        "interestingFact": "Dominica is home to Boiling Lake, the second-largest thermally active boiling lake in the world."
+    },
+    {
+        "id": 49,
+        "countryName": "Dominican Republic",
+        "capital": "Santo Domingo",
+        "population": 11332972,
+        "interestingFact": "Santo Domingo is the oldest continuously inhabited European settlement in the Americas, founded in 1496."
+    },
+    {
+        "id": 50,
+        "countryName": "Ecuador",
+        "capital": "Quito",
+        "population": 18190484,
+        "interestingFact": "Ecuador's Mount Chimborazo is the farthest point from Earth's center due to the planet's equatorial bulge."
+    },
+    {
+        "id": 51,
+        "countryName": "Egypt",
+        "capital": "Cairo",
+        "population": 112716598,
+        "interestingFact": "The Great Pyramid of Giza is the only one of the Seven Wonders of the Ancient World still standing."
+    },
+    {
+        "id": 52,
+        "countryName": "El Salvador",
+        "capital": "San Salvador",
+        "population": 6364943,
+        "interestingFact": "El Salvador is known as the 'Land of Volcanoes' and is the smallest and most densely populated country in Central America."
+    },
+    {
+        "id": 53,
+        "countryName": "Equatorial Guinea",
+        "capital": "Malabo",
+        "population": 1714671,
+        "interestingFact": "Equatorial Guinea is the only sovereign African state in which Spanish is an official language."
+    },
+    {
+        "id": 54,
+        "countryName": "Eritrea",
+        "capital": "Asmara",
+        "population": 3748901,
+        "interestingFact": "Eritrea's capital, Asmara, is a UNESCO World Heritage site renowned for its well-preserved Italian modernist architecture."
+    },
+    {
+        "id": 55,
+        "countryName": "Estonia",
+        "capital": "Tallinn",
+        "population": 1365884,
+        "interestingFact": "Estonia was the first country in the world to allow online voting in national elections in 2005."
+    },
+    {
+        "id": 56,
+        "countryName": "Eswatini",
+        "capital": "Mbabane",
+        "population": 1210822,
+        "interestingFact": "Eswatini is one of the world's last remaining absolute monarchies and was formerly known as Swaziland until 2018."
+    },
+    {
+        "id": 57,
+        "countryName": "Ethiopia",
+        "capital": "Addis Ababa",
+        "population": 126527060,
+        "interestingFact": "Ethiopia is the birthplace of Arabica coffee and follows a unique calendar that is 7 to 8 years behind the Gregorian calendar."
+    },
+    {
+        "id": 58,
+        "countryName": "Fiji",
+        "capital": "Suva",
+        "population": 936375,
+        "interestingFact": "Fiji is made up of over 330 islands, though only about 110 are permanently inhabited."
+    },
+    {
+        "id": 59,
+        "countryName": "Finland",
+        "capital": "Helsinki",
+        "population": 5584264,
+        "interestingFact": "Finland has over 3 million saunas—roughly one sauna for every two residents."
+    },
+    {
+        "id": 60,
+        "countryName": "France",
+        "capital": "Paris",
+        "population": 68170228,
+        "interestingFact": "France is the most visited tourist destination in the world and spans 12 time zones due to its overseas territories."
+    },
+    {
+        "id": 61,
+        "countryName": "Gabon",
+        "capital": "Libreville",
+        "population": 2436566,
+        "interestingFact": "Nearly 88% of Gabon is covered by rainforest, and over 11% of the country is designated as national parks."
+    },
+    {
+        "id": 62,
+        "countryName": "Gambia",
+        "capital": "Banjul",
+        "population": 2773168,
+        "interestingFact": "The Gambia is the smallest country on mainland Africa and is almost entirely surrounded by Senegal."
+    },
+    {
+        "id": 63,
+        "countryName": "Georgia",
+        "capital": "Tbilisi",
+        "population": 3760365,
+        "interestingFact": "Georgia is widely considered the birthplace of wine, with archaeological evidence of winemaking dating back 8,000 years."
+    },
+    {
+        "id": 64,
+        "countryName": "Germany",
+        "capital": "Berlin",
+        "population": 84482267,
+        "interestingFact": "Germany has over 1,500 different varieties of beer and more than 20,000 castles."
+    },
+    {
+        "id": 65,
+        "countryName": "Ghana",
+        "capital": "Accra",
+        "population": 34121985,
+        "interestingFact": "Ghana is home to Lake Volta, the largest man-made reservoir in the world by surface area."
+    },
+    {
+        "id": 66,
+        "countryName": "Greece",
+        "capital": "Athens",
+        "population": 10341277,
+        "interestingFact": "Greece is the birthplace of democracy, Western philosophy, and the Olympic Games."
+    },
+    {
+        "id": 67,
+        "countryName": "Grenada",
+        "capital": "St. George's",
+        "population": 126183,
+        "interestingFact": "Grenada is known as the 'Spice Isle' and is one of the world's largest exporters of nutmeg and mace."
+    },
+    {
+        "id": 68,
+        "countryName": "Guatemala",
+        "capital": "Guatemala City",
+        "population": 18092026,
+        "interestingFact": "Guatemala was the heartland of the ancient Maya civilization and is the birthplace of chocolate."
+    },
+    {
+        "id": 69,
+        "countryName": "Guinea",
+        "capital": "Conakry",
+        "population": 14190612,
+        "interestingFact": "Guinea holds the world's largest reserves of bauxite, the primary ore used to produce aluminum."
+    },
+    {
+        "id": 70,
+        "countryName": "Guinea-Bissau",
+        "capital": "Bissau",
+        "population": 2150842,
+        "interestingFact": "Guinea-Bissau includes the Bijagós Archipelago, a UNESCO Biosphere Reserve of 88 islands home to saltwater hippos."
+    },
+    {
+        "id": 71,
+        "countryName": "Guyana",
+        "capital": "Georgetown",
+        "population": 813834,
+        "interestingFact": "Guyana is the only South American nation where English is the official language."
+    },
+    {
+        "id": 72,
+        "countryName": "Haiti",
+        "capital": "Port-au-Prince",
+        "population": 11724763,
+        "interestingFact": "Haiti became the first independent nation in Latin America and the Caribbean—and the first Black-led republic—in 1804."
+    },
+    {
+        "id": 73,
+        "countryName": "Honduras",
+        "capital": "Tegucigalpa",
+        "population": 10593798,
+        "interestingFact": "Honduras is home to the Copán ruins, famous for having the longest known Maya hieroglyphic stairway."
+    },
+    {
+        "id": 74,
+        "countryName": "Hungary",
+        "capital": "Budapest",
+        "population": 9589872,
+        "interestingFact": "Budapest sits on over 120 thermal springs, giving it more thermal bathhouses than any other capital city."
+    },
+    {
+        "id": 75,
+        "countryName": "Iceland",
+        "capital": "Reykjavik",
+        "population": 393600,
+        "interestingFact": "Iceland has no mosquitoes and relies almost entirely on geothermal and hydroelectric power."
+    },
+    {
+        "id": 76,
+        "countryName": "India",
+        "capital": "New Delhi",
+        "population": 1428627663,
+        "interestingFact": "India is the world's most populous country and the birthplace of four major religions: Hinduism, Buddhism, Jainism, and Sikhism."
+    },
+    {
+        "id": 77,
+        "countryName": "Indonesia",
+        "capital": "Jakarta",
+        "population": 277534122,
+        "interestingFact": "Indonesia is the world's largest archipelago nation, consisting of more than 17,000 islands."
+    },
+    {
+        "id": 78,
+        "countryName": "Iran",
+        "capital": "Tehran",
+        "population": 89172767,
+        "interestingFact": "Iran is home to one of the world's oldest continuous civilizations and is the origin of the Persian carpet."
+    },
+    {
+        "id": 79,
+        "countryName": "Iraq",
+        "capital": "Baghdad",
+        "population": 45504560,
+        "interestingFact": "Ancient Mesopotamia, located in modern-day Iraq, is known as the 'Cradle of Civilization' where writing and the wheel were invented."
+    },
+    {
+        "id": 80,
+        "countryName": "Ireland",
+        "capital": "Dublin",
+        "population": 5262382,
+        "interestingFact": "Ireland is the only country in the world with a musical instrument—the Celtic harp—as its national symbol."
+    },
+    {
+        "id": 81,
+        "countryName": "Israel",
+        "capital": "Jerusalem",
+        "population": 9756700,
+        "interestingFact": "Israel is the only country to have successfully revived a dead language—Hebrew—as its everyday spoken national language."
+    },
+    {
+        "id": 82,
+        "countryName": "Italy",
+        "capital": "Rome",
+        "population": 58870762,
+        "interestingFact": "Italy has more UNESCO World Heritage sites than any other country in the world."
+    },
+    {
+        "id": 83,
+        "countryName": "Ivory Coast (Côte d'Ivoire)",
+        "capital": "Yamoussoukro",
+        "population": 28873034,
+        "interestingFact": "Ivory Coast is the world's largest producer and exporter of cocoa beans, supplying over 40% of global demand."
+    },
+    {
+        "id": 84,
+        "countryName": "Jamaica",
+        "capital": "Kingston",
+        "population": 2825544,
+        "interestingFact": "Jamaica was the first Caribbean country to gain independence and is the birthplace of reggae music."
+    },
+    {
+        "id": 85,
+        "countryName": "Japan",
+        "capital": "Tokyo",
+        "population": 124352000,
+        "interestingFact": "Japan is home to the world's oldest continuously operating company, Kongō Gumi, founded in 578 AD."
+    },
+    {
+        "id": 86,
+        "countryName": "Jordan",
+        "capital": "Amman",
+        "population": 11337052,
+        "interestingFact": "Jordan is home to Petra, an ancient city carved directly into rose-red sandstone cliffs."
+    },
+    {
+        "id": 87,
+        "countryName": "Kazakhstan",
+        "capital": "Astana",
+        "population": 19879000,
+        "interestingFact": "Kazakhstan is the world's largest landlocked country and the birthplace of the domestic apple and horse riding."
+    },
+    {
+        "id": 88,
+        "countryName": "Kenya",
+        "capital": "Nairobi",
+        "population": 55100586,
+        "interestingFact": "Kenya's Great Rift Valley is considered a cradle of humanity, with some of the earliest hominid fossils discovered there."
+    },
+    {
+        "id": 89,
+        "countryName": "Kiribati",
+        "capital": "Tarawa",
+        "population": 133515,
+        "interestingFact": "Kiribati is the only country in the world situated in all four hemispheres (Northern, Southern, Eastern, and Western)."
+    },
+    {
+        "id": 90,
+        "countryName": "Kuwait",
+        "capital": "Kuwait City",
+        "population": 4310108,
+        "interestingFact": "Kuwait has no permanent rivers or lakes, relying heavily on desalination plants for freshwater."
+    },
+    {
+        "id": 91,
+        "countryName": "Kyrgyzstan",
+        "capital": "Bishkek",
+        "population": 7100000,
+        "interestingFact": "Over 90% of Kyrgyzstan is mountainous, and it is home to Issyk-Kul, the second-largest alpine lake in the world."
+    },
+    {
+        "id": 92,
+        "countryName": "Laos",
+        "capital": "Vientiane",
+        "population": 7633779,
+        "interestingFact": "Laos is the only landlocked country in Southeast Asia and is known as the 'Land of a Million Elephants.'"
+    },
+    {
+        "id": 93,
+        "countryName": "Latvia",
+        "capital": "Riga",
+        "population": 1883008,
+        "interestingFact": "Latvia's capital, Riga, has the highest concentration of Art Nouveau architecture in the world."
+    },
+    {
+        "id": 94,
+        "countryName": "Lebanon",
+        "capital": "Beirut",
+        "population": 5353930,
+        "interestingFact": "Lebanon is home to Byblos, one of the oldest continuously inhabited cities in the world, dating back over 7,000 years."
+    },
+    {
+        "id": 95,
+        "countryName": "Lesotho",
+        "capital": "Maseru",
+        "population": 2330318,
+        "interestingFact": "Lesotho is the only independent state in the world that lies entirely above 1,000 meters in elevation."
+    },
+    {
+        "id": 96,
+        "countryName": "Liberia",
+        "capital": "Monrovia",
+        "population": 5418377,
+        "interestingFact": "Liberia is Africa's oldest modern republic, founded in 1847 by freed African-American slaves."
+    },
+    {
+        "id": 97,
+        "countryName": "Libya",
+        "capital": "Tripoli",
+        "population": 6888388,
+        "interestingFact": "Over 90% of Libya is covered by the Sahara Desert, and it recorded one of the highest surface temperatures on Earth."
+    },
+    {
+        "id": 98,
+        "countryName": "Liechtenstein",
+        "capital": "Vaduz",
+        "population": 39584,
+        "interestingFact": "Liechtenstein is the world's largest exporter of false teeth and is doubly landlocked."
+    },
+    {
+        "id": 99,
+        "countryName": "Lithuania",
+        "capital": "Vilnius",
+        "population": 2871897,
+        "interestingFact": "Lithuanian is one of the oldest living Indo-European languages, retaining features closely related to ancient Sanskrit."
+    },
+    {
+        "id": 100,
+        "countryName": "Luxembourg",
+        "capital": "Luxembourg City",
+        "population": 660809,
+        "interestingFact": "Luxembourg became the first country in the world to make all public transportation free in 2020."
+    },
+    {
+        "id": 101,
+        "countryName": "Madagascar",
+        "capital": "Antananarivo",
+        "population": 30325732,
+        "interestingFact": "Around 90% of Madagascar's wildlife, including lemurs, is found nowhere else on Earth."
+    },
+    {
+        "id": 102,
+        "countryName": "Malawi",
+        "capital": "Lilongwe",
+        "population": 20931751,
+        "interestingFact": "Lake Malawi contains more species of fish than any other lake in the world, including over 1,000 species of cichlids."
+    },
+    {
+        "id": 103,
+        "countryName": "Malaysia",
+        "capital": "Kuala Lumpur",
+        "population": 34308525,
+        "interestingFact": "Malaysia is home to the Sarawak Chamber, the largest known underground cave chamber in the world by area."
+    },
+    {
+        "id": 104,
+        "countryName": "Maldives",
+        "capital": "Malé",
+        "population": 521021,
+        "interestingFact": "The Maldives is the flattest country on Earth, with an average ground level elevation of just 1.5 meters above sea level."
+    },
+    {
+        "id": 105,
+        "countryName": "Mali",
+        "capital": "Bamako",
+        "population": 23293698,
+        "interestingFact": "Mali's ancient city of Timbuktu was a legendary center of Islamic scholarship and home to hundreds of thousands of historic manuscripts."
+    },
+    {
+        "id": 106,
+        "countryName": "Malta",
+        "capital": "Valletta",
+        "population": 553214,
+        "interestingFact": "Malta's Megalithic Temples are among the oldest freestanding stone structures in the world, predating Stonehenge and the Egyptian pyramids."
+    },
+    {
+        "id": 107,
+        "countryName": "Marshall Islands",
+        "capital": "Majuro",
+        "population": 41996,
+        "interestingFact": "The Marshall Islands established the world's largest shark sanctuary in 2011, covering nearly 2 million square kilometers of ocean."
+    },
+    {
+        "id": 108,
+        "countryName": "Mauritania",
+        "capital": "Nouakchott",
+        "population": 4862989,
+        "interestingFact": "Mauritania is home to the Richat Structure (Eye of the Sahara), a massive geological dome visible from space."
+    },
+    {
+        "id": 109,
+        "countryName": "Mauritius",
+        "capital": "Port Louis",
+        "population": 1261041,
+        "interestingFact": "Mauritius was the only known home of the now-extinct flightless dodo bird."
+    },
+    {
+        "id": 110,
+        "countryName": "Mexico",
+        "capital": "Mexico City",
+        "population": 128455567,
+        "interestingFact": "Mexico City is built on the ruins of the Aztec capital Tenochtitlan and is sinking by several centimeters every year."
+    },
+    {
+        "id": 111,
+        "countryName": "Micronesia",
+        "capital": "Palikir",
+        "population": 115023,
+        "interestingFact": "Micronesia's island of Yap is famous for Rai stones—massive carved stone disks historically used as currency."
+    },
+    {
+        "id": 112,
+        "countryName": "Moldova",
+        "capital": "Chișinău",
+        "population": 2512758,
+        "interestingFact": "Moldova is home to Mileștii Mici, the largest underground wine cellar in the world, stretching over 200 kilometers."
+    },
+    {
+        "id": 113,
+        "countryName": "Monaco",
+        "capital": "Monaco",
+        "population": 36297,
+        "interestingFact": "Monaco is the second-smallest country in the world by area and has the highest population density of any sovereign nation."
+    },
+    {
+        "id": 114,
+        "countryName": "Mongolia",
+        "capital": "Ulaanbaatar",
+        "population": 3447157,
+        "interestingFact": "Mongolia is the most sparsely populated sovereign country in the world, with roughly two people per square kilometer."
+    },
+    {
+        "id": 115,
+        "countryName": "Montenegro",
+        "capital": "Podgorica",
+        "population": 616695,
+        "interestingFact": "Montenegro's Tara River Canyon is the deepest gorge in Europe."
+    },
+    {
+        "id": 116,
+        "countryName": "Morocco",
+        "capital": "Rabat",
+        "population": 37840044,
+        "interestingFact": "Morocco is home to the University of al-Qarawiyyin in Fez, recognized by UNESCO as the oldest continually operating university in the world."
+    },
+    {
+        "id": 117,
+        "countryName": "Mozambique",
+        "capital": "Maputo",
+        "population": 33897354,
+        "interestingFact": "Mozambique is the only country in the world whose flag features a modern assault rifle (an AK-47)."
+    },
+    {
+        "id": 118,
+        "countryName": "Myanmar",
+        "capital": "Naypyidaw",
+        "population": 54577997,
+        "interestingFact": "Myanmar's Bagan plain contains over 2,200 surviving ancient Buddhist temples and pagodas."
+    },
+    {
+        "id": 119,
+        "countryName": "Namibia",
+        "capital": "Windhoek",
+        "population": 2604172,
+        "interestingFact": "Namibia is home to the Namib Desert, widely considered the oldest desert in the world at over 55 million years old."
+    },
+    {
+        "id": 120,
+        "countryName": "Nauru",
+        "capital": "Yaren",
+        "population": 12780,
+        "interestingFact": "Nauru is the world's smallest island nation and the only republic in the world without an official capital city."
+    },
+    {
+        "id": 121,
+        "countryName": "Nepal",
+        "capital": "Kathmandu",
+        "population": 30896590,
+        "interestingFact": "Nepal contains 8 of the world's 10 highest mountain peaks, including Mount Everest, and has the only non-rectangular national flag."
+    },
+    {
+        "id": 122,
+        "countryName": "Netherlands",
+        "capital": "Amsterdam",
+        "population": 17879488,
+        "interestingFact": "About one-third of the Netherlands lies below sea level, protected by an intricate network of dikes and polders."
+    },
+    {
+        "id": 123,
+        "countryName": "New Zealand",
+        "capital": "Wellington",
+        "population": 5223100,
+        "interestingFact": "New Zealand was the first self-governing country in the world to grant women the right to vote in 1893."
+    },
+    {
+        "id": 124,
+        "countryName": "Nicaragua",
+        "capital": "Managua",
+        "population": 7046310,
+        "interestingFact": "Lake Nicaragua is the only freshwater lake in the world that contains oceanic animal life, including bull sharks."
+    },
+    {
+        "id": 125,
+        "countryName": "Niger",
+        "capital": "Niamey",
+        "population": 27202843,
+        "interestingFact": "Niger is home to the Arbre du Ténéré, once considered the most isolated tree on Earth, standing 400 km from any other tree."
+    },
+    {
+        "id": 126,
+        "countryName": "Nigeria",
+        "capital": "Abuja",
+        "population": 223804632,
+        "interestingFact": "Nigeria is Africa's most populous country and has the highest rate of twin births in the world."
+    },
+    {
+        "id": 127,
+        "countryName": "North Korea",
+        "capital": "Pyongyang",
+        "population": 26160821,
+        "interestingFact": "North Korea's Rungrado 1st of May Stadium in Pyongyang is the largest stadium in the world by seating capacity."
+    },
+    {
+        "id": 128,
+        "countryName": "North Macedonia",
+        "capital": "Skopje",
+        "population": 1829954,
+        "interestingFact": "Lake Ohrid in North Macedonia is one of Europe's oldest and deepest lakes, preserving a unique aquatic ecosystem."
+    },
+    {
+        "id": 129,
+        "countryName": "Norway",
+        "capital": "Oslo",
+        "population": 5519594,
+        "interestingFact": "Norway is home to the Lærdal Tunnel, the longest road tunnel in the world at 24.5 kilometers."
+    },
+    {
+        "id": 130,
+        "countryName": "Oman",
+        "capital": "Muscat",
+        "population": 4644384,
+        "interestingFact": "Oman is the oldest independent state in the Arab world and was historically famous for its frankincense trade."
+    },
+    {
+        "id": 131,
+        "countryName": "Pakistan",
+        "capital": "Islamabad",
+        "population": 240485658,
+        "interestingFact": "Pakistan is home to K2, the second-highest mountain on Earth, and the Khewra Salt Mine, the second-largest salt mine in the world."
+    },
+    {
+        "id": 132,
+        "countryName": "Palau",
+        "capital": "Ngerulmud",
+        "population": 18058,
+        "interestingFact": "Palau's Jellyfish Lake is home to millions of stingless golden jellyfish that migrate across the lake daily."
+    },
+    {
+        "id": 133,
+        "countryName": "Palestine",
+        "capital": "East Jerusalem",
+        "population": 5371230,
+        "interestingFact": "Jericho in the West Bank is one of the oldest continuously inhabited cities in the world, with settlements dating back over 11,000 years."
+    },
+    {
+        "id": 134,
+        "countryName": "Panama",
+        "capital": "Panama City",
+        "population": 4468087,
+        "interestingFact": "Panama is the only place in the world where you can watch the sun rise over the Pacific Ocean and set over the Atlantic Ocean."
+    },
+    {
+        "id": 135,
+        "countryName": "Papua New Guinea",
+        "capital": "Port Moresby",
+        "population": 10329931,
+        "interestingFact": "Papua New Guinea is the most linguistically diverse country in the world, with over 840 living languages spoken."
+    },
+    {
+        "id": 136,
+        "countryName": "Paraguay",
+        "capital": "Asunción",
+        "population": 6861524,
+        "interestingFact": "Paraguay is the only country in the world whose national flag has different emblems on its front and back sides."
+    },
+    {
+        "id": 137,
+        "countryName": "Peru",
+        "capital": "Lima",
+        "population": 34352719,
+        "interestingFact": "Peru is the origin of the potato and grows more than 3,000 distinct varieties of the crop."
+    },
+    {
+        "id": 138,
+        "countryName": "Philippines",
+        "capital": "Manila",
+        "population": 117337368,
+        "interestingFact": "The Philippines is an archipelago of over 7,600 islands and is home to the world's longest underground navigable river."
+    },
+    {
+        "id": 139,
+        "countryName": "Poland",
+        "capital": "Warsaw",
+        "population": 36753736,
+        "interestingFact": "Poland is home to Malbork Castle, the largest brick castle in the world by land area."
+    },
+    {
+        "id": 140,
+        "countryName": "Portugal",
+        "capital": "Lisbon",
+        "population": 10525347,
+        "interestingFact": "Portugal is the world's largest producer of cork, accounting for around half of global production."
+    },
+    {
+        "id": 141,
+        "countryName": "Qatar",
+        "capital": "Doha",
+        "population": 2716391,
+        "interestingFact": "Qatar is one of the few places in the world where towering sand dunes meet the sea, at Khor Al Adaid (the Inland Sea)."
+    },
+    {
+        "id": 142,
+        "countryName": "Romania",
+        "capital": "Bucharest",
+        "population": 19051562,
+        "interestingFact": "Romania's Palace of the Parliament in Bucharest is the heaviest building in the world."
+    },
+    {
+        "id": 143,
+        "countryName": "Russia",
+        "capital": "Moscow",
+        "population": 144444359,
+        "interestingFact": "Russia is the largest country in the world by land area, covering 11 time zones and bordering 14 countries."
+    },
+    {
+        "id": 144,
+        "countryName": "Rwanda",
+        "capital": "Kigali",
+        "population": 14094683,
+        "interestingFact": "Rwanda banned single-use plastic bags in 2008 and has the highest percentage of women in parliament globally."
+    },
+    {
+        "id": 145,
+        "countryName": "Saint Kitts and Nevis",
+        "capital": "Basseterre",
+        "population": 47755,
+        "interestingFact": "Saint Kitts and Nevis is the smallest sovereign state in the Western Hemisphere in both area and population."
+    },
+    {
+        "id": 146,
+        "countryName": "Saint Lucia",
+        "capital": "Castries",
+        "population": 180251,
+        "interestingFact": "Saint Lucia is the only sovereign nation in the world named after a historical woman."
+    },
+    {
+        "id": 147,
+        "countryName": "Saint Vincent and the Grenadines",
+        "capital": "Kingstown",
+        "population": 103698,
+        "interestingFact": "The country's Botanical Gardens, founded in 1765, are the oldest in the Western Hemisphere."
+    },
+    {
+        "id": 148,
+        "countryName": "Samoa",
+        "capital": "Apia",
+        "population": 225681,
+        "interestingFact": "In 2011, Samoa skipped an entire day (December 30) to jump west of the International Date Line for trade alignment."
+    },
+    {
+        "id": 149,
+        "countryName": "San Marino",
+        "capital": "San Marino",
+        "population": 33642,
+        "interestingFact": "Founded in 301 AD, San Marino is the oldest surviving sovereign state and constitutional republic in the world."
+    },
+    {
+        "id": 150,
+        "countryName": "São Tomé and Príncipe",
+        "capital": "São Tomé",
+        "population": 231856,
+        "interestingFact": "São Tomé and Príncipe is Africa's second-smallest country and lies right on the Equator in the Gulf of Guinea."
+    },
+    {
+        "id": 151,
+        "countryName": "Saudi Arabia",
+        "capital": "Riyadh",
+        "population": 36947025,
+        "interestingFact": "Saudi Arabia is the largest country in the world without a single permanent river."
+    },
+    {
+        "id": 152,
+        "countryName": "Senegal",
+        "capital": "Dakar",
+        "population": 17763163,
+        "interestingFact": "Senegal is home to Lake Retba (Lac Rose), famous for its vivid pink waters caused by salt-loving algae."
+    },
+    {
+        "id": 153,
+        "countryName": "Serbia",
+        "capital": "Belgrade",
+        "population": 6623183,
+        "interestingFact": "Serbia is one of the world's largest exporters of raspberries, producing nearly a third of the global supply."
+    },
+    {
+        "id": 154,
+        "countryName": "Seychelles",
+        "capital": "Victoria",
+        "population": 119773,
+        "interestingFact": "Seychelles is home to Aldabra, the world's largest raised coral atoll, inhabited by over 100,000 giant tortoises."
+    },
+    {
+        "id": 155,
+        "countryName": "Sierra Leone",
+        "capital": "Freetown",
+        "population": 8791092,
+        "interestingFact": "Sierra Leone's capital, Freetown, was founded in 1792 as a settlement for freed enslaved people."
+    },
+    {
+        "id": 156,
+        "countryName": "Singapore",
+        "capital": "Singapore",
+        "population": 5917600,
+        "interestingFact": "Singapore is one of only three surviving sovereign city-states in the world and features the world's first nocturnal zoo."
+    },
+    {
+        "id": 157,
+        "countryName": "Slovakia",
+        "capital": "Bratislava",
+        "population": 5426740,
+        "interestingFact": "Slovakia has over 6,000 caves and the highest number of castles and châteaux per capita in the world."
+    },
+    {
+        "id": 158,
+        "countryName": "Slovenia",
+        "capital": "Ljubljana",
+        "population": 2120937,
+        "interestingFact": "Slovenia is home to Postojna Cave, which features the world's first underground railway inside a cave system."
+    },
+    {
+        "id": 159,
+        "countryName": "Solomon Islands",
+        "capital": "Honiara",
+        "population": 740424,
+        "interestingFact": "The Solomon Islands consist of nearly 1,000 islands across the South Pacific and played a pivotal role in World War II."
+    },
+    {
+        "id": 160,
+        "countryName": "Somalia",
+        "capital": "Mogadishu",
+        "population": 18143378,
+        "interestingFact": "Somalia has the longest coastline on mainland Africa, stretching over 3,300 kilometers."
+    },
+    {
+        "id": 161,
+        "countryName": "South Africa",
+        "capital": "Pretoria",
+        "population": 60414495,
+        "interestingFact": "South Africa is the only country in the world with three capital cities: Pretoria (executive), Cape Town (legislative), and Bloemfontein (judicial)."
+    },
+    {
+        "id": 162,
+        "countryName": "South Korea",
+        "capital": "Seoul",
+        "population": 51712619,
+        "interestingFact": "South Korea is the birthplace of esports and features the world's fastest average internet connection speeds."
+    },
+    {
+        "id": 163,
+        "countryName": "South Sudan",
+        "capital": "Juba",
+        "population": 11088796,
+        "interestingFact": "South Sudan is the world's newest internationally recognized sovereign country, having gained independence in July 2011."
+    },
+    {
+        "id": 164,
+        "countryName": "Spain",
+        "capital": "Madrid",
+        "population": 48345223,
+        "interestingFact": "Spain produces nearly half of the world's olive oil and is home to the world's oldest operating restaurant, Sobrino de Botín (1725)."
+    },
+    {
+        "id": 165,
+        "countryName": "Sri Lanka",
+        "capital": "Sri Jayawardenepura Kotte",
+        "population": 22037000,
+        "interestingFact": "Sri Lanka is the world's largest exporter of true Ceylon cinnamon and was the first country to elect a female prime minister in 1960."
+    },
+    {
+        "id": 166,
+        "countryName": "Sudan",
+        "capital": "Khartoum",
+        "population": 48109006,
+        "interestingFact": "Sudan has more ancient pyramids than Egypt, with over 200 Nubian pyramids built in the Meroë region."
+    },
+    {
+        "id": 167,
+        "countryName": "Suriname",
+        "capital": "Paramaribo",
+        "population": 623236,
+        "interestingFact": "Suriname is the smallest sovereign country in South America and is over 90% covered by tropical rainforest."
+    },
+    {
+        "id": 168,
+        "countryName": "Sweden",
+        "capital": "Stockholm",
+        "population": 10551707,
+        "interestingFact": "Sweden has more islands than any other country in the world—over 267,500—and recycles nearly 99% of its household waste."
+    },
+    {
+        "id": 169,
+        "countryName": "Switzerland",
+        "capital": "Bern",
+        "population": 8849852,
+        "interestingFact": "Switzerland has enough nuclear fallout shelters to accommodate more than its entire population."
+    },
+    {
+        "id": 170,
+        "countryName": "Syria",
+        "capital": "Damascus",
+        "population": 23227014,
+        "interestingFact": "Damascus is widely considered the oldest continuously inhabited capital city in the world."
+    },
+    {
+        "id": 171,
+        "countryName": "Tajikistan",
+        "capital": "Dushanbe",
+        "population": 10143543,
+        "interestingFact": "Over 90% of Tajikistan is covered by mountains, including the Pamir Mountains known as the 'Roof of the World.'"
+    },
+    {
+        "id": 172,
+        "countryName": "Tanzania",
+        "capital": "Dodoma",
+        "population": 67438106,
+        "interestingFact": "Tanzania is home to Mount Kilimanjaro, Africa's highest peak, and the Serengeti's annual Great Migration."
+    },
+    {
+        "id": 173,
+        "countryName": "Thailand",
+        "capital": "Bangkok",
+        "population": 71801279,
+        "interestingFact": "Thailand is the only Southeast Asian country that was never colonized by a European power."
+    },
+    {
+        "id": 174,
+        "countryName": "Timor-Leste",
+        "capital": "Dili",
+        "population": 1360596,
+        "interestingFact": "Timor-Leste was the first new sovereign state of the 21st century, gaining independence in May 2002."
+    },
+    {
+        "id": 175,
+        "countryName": "Togo",
+        "capital": "Lomé",
+        "population": 9053799,
+        "interestingFact": "Togo is one of the narrowest countries in the world, measuring less than 115 kilometers wide at its broadest point."
+    },
+    {
+        "id": 176,
+        "countryName": "Tonga",
+        "capital": "Nukuʻalofa",
+        "population": 107773,
+        "interestingFact": "Tonga is the only Pacific island nation never to have lost its indigenous governance to foreign colonization."
+    },
+    {
+        "id": 177,
+        "countryName": "Trinidad and Tobago",
+        "capital": "Port of Spain",
+        "population": 1534937,
+        "interestingFact": "Trinidad and Tobago is the birthplace of the steelpan—the only acoustic musical instrument invented in the 20th century."
+    },
+    {
+        "id": 178,
+        "countryName": "Tunisia",
+        "capital": "Tunis",
+        "population": 12458223,
+        "interestingFact": "Tunisia is the northernmost country in Africa and contains the ruins of the ancient city of Carthage."
+    },
+    {
+        "id": 179,
+        "countryName": "Turkey",
+        "capital": "Ankara",
+        "population": 85326000,
+        "interestingFact": "Turkey's largest city, Istanbul, is the only metropolis in the world situated on two continents: Europe and Asia."
+    },
+    {
+        "id": 180,
+        "countryName": "Turkmenistan",
+        "capital": "Ashgabat",
+        "population": 6516100,
+        "interestingFact": "Turkmenistan is home to the Darvaza Gas Crater, a burning natural gas field known as the 'Door to Hell' that has been ablaze since 1971."
+    },
+    {
+        "id": 181,
+        "countryName": "Tuvalu",
+        "capital": "Funafuti",
+        "population": 11396,
+        "interestingFact": "Tuvalu earns significant national revenue from leasing its '.tv' internet domain extension to media companies."
+    },
+    {
+        "id": 182,
+        "countryName": "Uganda",
+        "capital": "Kampala",
+        "population": 48582334,
+        "interestingFact": "Uganda is home to roughly half of the world's remaining endangered mountain gorillas."
+    },
+    {
+        "id": 183,
+        "countryName": "Ukraine",
+        "capital": "Kyiv",
+        "population": 36744634,
+        "interestingFact": "Ukraine is the largest country located entirely within Europe and is home to the deepest metro station in the world, Arsenalna."
+    },
+    {
+        "id": 184,
+        "countryName": "United Arab Emirates",
+        "capital": "Abu Dhabi",
+        "population": 9516871,
+        "interestingFact": "The UAE is home to the Burj Khalifa in Dubai, the tallest man-made structure in the world at 828 meters."
+    },
+    {
+        "id": 185,
+        "countryName": "United Kingdom",
+        "capital": "London",
+        "population": 68350000,
+        "interestingFact": "The United Kingdom is the birthplace of the Industrial Revolution and the modern game of association football (soccer)."
+    },
+    {
+        "id": 186,
+        "countryName": "United States",
+        "capital": "Washington, D.C.",
+        "population": 334914895,
+        "interestingFact": "The United States established Yellowstone in 1872, widely recognized as the world's first national park."
+    },
+    {
+        "id": 187,
+        "countryName": "Uruguay",
+        "capital": "Montevideo",
+        "population": 3423108,
+        "interestingFact": "Uruguay hosted and won the very first FIFA World Cup in 1930."
+    },
+    {
+        "id": 188,
+        "countryName": "Uzbekistan",
+        "capital": "Tashkent",
+        "population": 36412350,
+        "interestingFact": "Uzbekistan is one of only two doubly landlocked countries in the world, meaning it is surrounded entirely by other landlocked countries."
+    },
+    {
+        "id": 189,
+        "countryName": "Vanuatu",
+        "capital": "Port Vila",
+        "population": 334506,
+        "interestingFact": "Vanuatu is the birthplace of bungee jumping, inspired by the local 'land diving' ritual on Pentecost Island."
+    },
+    {
+        "id": 190,
+        "countryName": "Vatican City",
+        "capital": "Vatican City",
+        "population": 764,
+        "interestingFact": "Vatican City is the smallest independent state in the world by both area and population."
+    },
+    {
+        "id": 191,
+        "countryName": "Venezuela",
+        "capital": "Caracas",
+        "population": 28838499,
+        "interestingFact": "Venezuela is home to Angel Falls, the world's highest uninterrupted waterfall at 979 meters."
+    },
+    {
+        "id": 192,
+        "countryName": "Vietnam",
+        "capital": "Hanoi",
+        "population": 98858950,
+        "interestingFact": "Vietnam is home to Son Doong Cave, the largest natural cave passage in the world by volume."
+    },
+    {
+        "id": 193,
+        "countryName": "Yemen",
+        "capital": "Sana'a",
+        "population": 34449825,
+        "interestingFact": "Yemen's Socotra Island is famous for its surreal alien-like flora, including the umbrella-shaped Dragon's Blood Tree."
+    },
+    {
+        "id": 194,
+        "countryName": "Zambia",
+        "capital": "Lusaka",
+        "population": 20569737,
+        "interestingFact": "Zambia shares Victoria Falls—the largest curtain of falling water in the world—with neighboring Zimbabwe."
+    },
+    {
+        "id": 195,
+        "countryName": "Zimbabwe",
+        "capital": "Harare",
+        "population": 16665409,
+        "interestingFact": "Zimbabwe is named after Great Zimbabwe, the largest stone ruins in sub-Saharan Africa built between the 11th and 15th centuries."
+    }
+]
